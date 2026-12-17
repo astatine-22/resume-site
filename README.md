@@ -26,4 +26,11 @@ All copy lives in `src/data/resume.ts` — edit there, not in components.
 - Note: the supplied PDF lists the M.Sc. without dates, so none are shown. 
 
 ## Deploy
-Static build — deploy `dist/` to any static host (Vercel, Netlify, Cloudflare Pages, GitHub Pages). No env vars or backend needed.
+**Live:** https://resume-site.astatine-22.workers.dev (Cloudflare Workers Static Assets, deployed with the `cf` CLI)
+
+Redeploy after any change:
+```bash
+npm run build
+cf deploy dist
+```
+No env vars or backend needed. (Static build — `dist/` also works on any static host.)
