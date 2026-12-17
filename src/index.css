@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-system, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+  --animate-marquee: marquee 28s linear infinite;
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+}
+
+:root, .dark {
+  --radius: 0.75rem;
+  --background: #06080f;
+  --foreground: #e7ecf3;
+  --card: #0c101c;
+  --card-foreground: #e7ecf3;
+  --primary: #34d399;
+  --primary-foreground: #04120c;
+  --secondary: #161d2e;
+  --secondary-foreground: #e7ecf3;
+  --muted: #111827;
+  --muted-foreground: #93a1b5;
+  --accent: #8b5cf6;
+  --accent-foreground: #ffffff;
+  --border: #1e293b;
+  --ring: #34d399;
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  ::selection { background: #34d399; color: #04120c; }
+}
+
+.bg-grid {
+  background-image: linear-gradient(to right, rgb(148 163 184 / .07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 184 / .07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+.text-gradient { @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-teal-200 to-violet-400; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+  section { break-inside: avoid; }
+}
