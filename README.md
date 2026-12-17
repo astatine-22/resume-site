@@ -21,7 +21,7 @@ npm run lint
 ## Content
 All copy lives in `src/data/resume.ts` — edit there, not in components.
 - CV download: `public/Sanat_Naik_Resume.pdf` — ATS-friendly 2-page PDF generated from `resume/build_pdf.py` (needs ReportLab: `pip install reportlab`, then `python3 resume/build_pdf.py`). Original supplied PDF kept at `resume/original-supplied-resume.pdf`. Content was extended with newer GitHub projects (HexBit → SampleSetu, Animopark, TradingViewAuto); empty/practice repos were deliberately excluded.
-- Avatar: `public/profile.jpg` — square crop of Sanat's LinkedIn headshot (source supplied as a WhatsApp JPEG)
+- Avatar: `public/profile.webp` — square crop of Sanat's LinkedIn headshot (source supplied as a WhatsApp JPEG) with the white studio background removed (flood-fill cutout) so it sits on the site's dark gradient; `public/profile.jpg` is the same cutout composited on dark for OG/social previews
 - Projects: FinWise, AI Chatbot, Interclass Quiz Website, HexBit (from the CV + GitHub)
 - Note: the supplied PDF lists the M.Sc. without dates, so none are shown. 
 

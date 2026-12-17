@@ -72,7 +72,7 @@ export default function App() {
       <header className="no-print fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
         <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6" aria-label="Main">
           <a href="#top" className="flex items-center gap-2.5 font-display font-bold">
-            <img src={profile.avatar} alt="" className="size-8 rounded-full ring-2 ring-emerald-400/60" />
+            <img src={profile.avatar} alt="" className="size-8 rounded-full bg-[#0a1410] ring-2 ring-emerald-400/60" />
             {profile.shortName}<span className="hidden font-mono text-xs font-normal text-muted-foreground sm:inline">~/resume</span>
           </a>
           <div className="hidden items-center gap-1 md:flex">
@@ -95,7 +95,7 @@ export default function App() {
           <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-20 sm:px-6 sm:pt-28">
             <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.09 } } }} className="flex flex-col items-start gap-8">
               <motion.div variants={{ hidden: { y: 20 }, show: { opacity: 1, y: 0 } }} className="flex items-center gap-4">
-                <img src={profile.avatar} alt="Sanat Naik" className="size-20 rounded-2xl ring-2 ring-emerald-400/50 sm:size-24" />
+                <img src={profile.avatar} alt="Sanat Naik" className="size-20 rounded-2xl bg-[radial-gradient(130%_130%_at_30%_15%,rgba(52,211,153,0.38),rgba(7,11,18,1)_62%)] ring-2 ring-emerald-400/50 sm:size-24" />
                 <div>
                   <Badge><Sparkles /> Open to opportunities</Badge>
                   <p className="mt-2 flex items-center gap-1.5 text-sm text-muted-foreground"><MapPin className="size-4" /> {profile.location}</p>
