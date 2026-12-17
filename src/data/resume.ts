@@ -6,7 +6,7 @@ export const profile = {
   email: "mrsanat07@gmail.com",
   github: "https://github.com/astatine-22",
   githubUser: "astatine-22",
-  avatar: "https://avatars.githubusercontent.com/u/192107111?v=4",
+  avatar: "/profile.jpg",
   linkedin: "https://www.linkedin.com/in/sanatnaik/",
   summary:
     "Versatile developer combining Android app development, AI/API integration, and Web3 cybersecurity, with hands-on blockchain security investigation experience. Proven track record of independently building and shipping full-stack projects from concept to deployment.",
